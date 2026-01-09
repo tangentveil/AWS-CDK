@@ -1,4 +1,4 @@
-@URL = https://82fbwbbj4f.execute-api.eu-north-1.amazonaws.com/prod/orders
+@URL = https://38k4fq23b5.execute-api.us-east-1.amazonaws.com/prod/orders
 
 ### Create Order
 POST {{URL}}
